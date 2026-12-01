@@ -101,7 +101,7 @@ Click to show code
 #### 1-5. Save as kmz for viewing in Google Earth
 
 ``` r
-# Colour gradient shows chronological order; labels show date, time and location quality (qi).
+# Show chronological order by colour gradient and label each point with date, time and location quality (qi)
 to_kmz( turtle.dd, 
         point_colour = function(n) grDevices::hcl.colors(n, "YlOrRd", rev = TRUE), 
         point_label = c("DateTime", "qi") )
