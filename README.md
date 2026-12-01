@@ -18,8 +18,10 @@ distribution analysis.
 install.packages("SDLfilter")
 
 # Or the development version from GitHub:
-install.packages("devtools")
-devtools::install_github("TakahiroShimada/SDLfilter")
+if (!requireNamespace("pak", quietly = TRUE)) {
+  install.packages("pak")
+}
+pak::pak("TakahiroShimada/SDLfilter")
 ```
 
 ## Usage
@@ -95,6 +97,15 @@ Click to show code
 </details>
 
 ![](man/figures/unnamed-chunk-7-1.png)
+
+#### 1-5. Export to Google Earth
+
+``` r
+# Using a colour gradient showing chronological order and labelling each point with its date, time and location quality (qi)
+to_kmz( turtle.dd, 
+        point_colour = function(n) grDevices::hcl.colors(n, "YlOrRd", rev = TRUE), 
+        point_label = c("DateTime", "qi") )
+```
 
 ### 2. Assessing sample sizes (probability-based approach)
 
@@ -217,7 +228,7 @@ ggplot(data = a$results, aes(x = x))+
 
 </details>
 
-![](man/figures/unnamed-chunk-13-1.png)
+![](man/figures/unnamed-chunk-14-1.png)
 
 > Please see the package help pages and Shimada et al. (2012, 2016,
 > 2021) for more details.
@@ -248,4 +259,4 @@ Evol* 12(2):288-297 doi:
 
 ## Current version
 
-Version 2.3.4 (2026-11-26)
+Version 2.4 (2026-12-01)
