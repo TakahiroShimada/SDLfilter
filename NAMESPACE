@@ -44,6 +44,7 @@ importFrom(pracma,
   polyval,
   rationalfit
 )
+importFrom(rlang,.data)
 importFrom(sf,
   st_as_sf,
   st_cast,

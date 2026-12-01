@@ -3,7 +3,7 @@
 #' @title Generate KMZ Files from Tracking Locations
 #'
 #' @description
-#' Generates KMZ files containing tracking locations and tracks. By default,
+#' Generates KMZ files containing locations and tracks. By default,
 #' the data are split by individual ID and one KMZ file is created for each
 #' individual. All locations can instead be combined in one KMZ file by setting
 #' \code{split_by = NULL}.
@@ -121,9 +121,7 @@
 #'
 #' @details
 #' Records with missing \code{lon}, \code{lat} or \code{DateTime} values are
-#' excluded. If the data are split using a column such as \code{id}, any row
-#' where the value in that column is missing cannot be assigned to an output
-#' file and is therefore removed.
+#' excluded.
 #'
 #' If \code{point_colour_by} is supplied, its retained values must not be
 #' missing. The colour mapping is determined across all retained data before
