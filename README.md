@@ -98,10 +98,11 @@ Click to show code
 
 ![](man/figures/unnamed-chunk-7-1.png)
 
-#### 1-5. Export to Google Earth
+#### 1-5. Save as kmz for viewing in Google Earth
 
 ``` r
-# Using a colour gradient showing chronological order and labelling each point with its date, time and location quality (qi)
+# Using a colour gradient to show chronological order, and labelling each point 
+# with its date, time and location quality (qi)
 to_kmz( turtle.dd, 
         point_colour = function(n) grDevices::hcl.colors(n, "YlOrRd", rev = TRUE), 
         point_label = c("DateTime", "qi") )

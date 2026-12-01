@@ -120,9 +120,10 @@ turtle.dd <- ddfilter(turtle.dup, vmax=V, vmaxlp=VLP)
  gridExtra::grid.arrange(p1, p2, layout_matrix=cbind(1,2))
 ```
 
-#### 1-5. Export to Google Earth 
+#### 1-5. Save as kmz for viewing in Google Earth 
 ```{r eval=FALSE} 
-# Using a colour gradient showing chronological order and labelling each point with its date, time and location quality (qi)
+# Using a colour gradient to show chronological order, and labelling each point 
+# with its date, time and location quality (qi)
 to_kmz( turtle.dd, 
         point_colour = function(n) grDevices::hcl.colors(n, "YlOrRd", rev = TRUE), 
         point_label = c("DateTime", "qi") )
