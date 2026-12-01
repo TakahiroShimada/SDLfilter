@@ -259,4 +259,4 @@ Evol* 12(2):288-297 doi:
 
 ## Current version
 
-Version 2.4 (2026-12-01)
+Version 2.4.0 (2026-12-01)

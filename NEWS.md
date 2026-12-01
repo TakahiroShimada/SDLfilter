@@ -8,7 +8,7 @@ output:
 News for Package 'SDLfilter'
 =========
 
-#### Version 2.4 (2026-12-01)
+#### Version 2.4.0 (2026-12-01)
 
 * reinstated and substantially revised the to_kmz function without relying on the archived plotKML package.
 * added options to split tracking data into separate KMZ files, customise file names, point symbols, labels and colours, and omit track lines.

@@ -253,6 +253,6 @@ Shimada, T, Thums, M, Hamann, M, et al. (2021) Optimising sample sizes for anima
 
 Current version
 --------
-Version 2.4 (2026-12-01)
+Version 2.4.0 (2026-12-01)
 
 
