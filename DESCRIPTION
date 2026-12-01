@@ -3,8 +3,12 @@ Type: Package
 Title: Filtering and Assessing the Sample Size of Tracking Data
 Version: 2.4
 Date: 2026-12-01
-Author: Takahiro Shimada
-Maintainer: Takahiro Shimada <taka.shimada@gmail.com>
+Authors@R: person(
+    given = "Takahiro",
+    family = "Shimada",
+    role = c("aut", "cre"),
+    email = "taka.shimada@gmail.com"
+    )
 Description: Functions for filtering GPS and Argos tracking locations,
     visualising animal tracks, generating KMZ files, and assessing sample size
     for analyses of animal distributions. The filters remove temporal and
