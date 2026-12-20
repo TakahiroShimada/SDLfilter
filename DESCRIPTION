@@ -1,8 +1,8 @@
 Package: SDLfilter
 Type: Package
 Title: Filtering and Assessing the Sample Size of Tracking Data
-Version: 2.4.0
-Date: 2026-12-01
+Version: 2.4.0.9001
+Date: 2026-12-21
 Authors@R: person(
     given = "Takahiro",
     family = "Shimada",
@@ -36,10 +36,11 @@ Imports:
     stars,
     utils,
     zip,
-    rlang
+    rlang,
+    units
 License: GPL-2 | file LICENSE
 URL: https://github.com/TakahiroShimada/SDLfilter
 BugReports: https://github.com/TakahiroShimada/SDLfilter/issues
 LazyData: true
 Encoding: UTF-8
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2

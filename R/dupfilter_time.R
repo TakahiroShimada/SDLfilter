@@ -167,20 +167,20 @@ dupfilter_time <- function (sdata, step.time = 0, no.cores = 1) {
       if(nrow(loc.before) > 0 & nrow(loc.after) > 0){
         # dist.before <- terra::distance(dup_xy, loc.before_xy, lonlat = TRUE)
         # dist.after <- terra::distance(dup_xy, loc.after_xy, lonlat = TRUE)
-        dist.before <- sf::st_distance(dup_xy, loc.before_xy)
-        dist.after <- sf::st_distance(dup_xy, loc.after_xy)
+        dist.before <- units::drop_units(sf::st_distance(dup_xy, loc.before_xy))
+        dist.after <- units::drop_units(sf::st_distance(dup_xy, loc.after_xy))
         dist.all <- cbind(dist.before, dist.after)
         dist.sum <- rowSums(dist.all)
         dist.min <- which.min(dist.sum)[1]
       } else if(nrow(loc.before) > 0){
         # dist.before <- terra::distance(dup_xy, loc.before_xy, lonlat = TRUE)
-        dist.before <- sf::st_distance(dup_xy, loc.before_xy)
-        dist.sum <- rowSums(as.matrix(dist.before))
+        dist.before <- units::drop_units(sf::st_distance(dup_xy, loc.before_xy))
+        dist.sum <- rowSums(dist.before)
         dist.min <- which.min(dist.sum)[1]
       } else if(nrow(loc.after) > 0){
         # dist.after <- terra::distance(dup_xy, loc.after_xy, lonlat = TRUE)
-        dist.after <- sf::st_distance(dup_xy, loc.after_xy)
-        dist.sum <- rowSums(as.matrix(dist.after))
+        dist.after <- units::drop_units(sf::st_distance(dup_xy, loc.after_xy))
+        dist.sum <- rowSums(dist.after)
         dist.min <- which.min(dist.sum)[1]
       } else {
         dist.min <- 1
