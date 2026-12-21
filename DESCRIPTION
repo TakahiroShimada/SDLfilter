@@ -1,7 +1,7 @@
 Package: SDLfilter
 Type: Package
 Title: Filtering and Assessing the Sample Size of Tracking Data
-Version: 2.4.0.9001
+Version: 2.4.1
 Date: 2026-12-21
 Authors@R: person(
     given = "Takahiro",
