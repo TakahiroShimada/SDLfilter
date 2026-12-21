@@ -1,15 +1,12 @@
 ## Test environments
-* win-builder: R-devel
-
+* Local: R CMD check
+* R-hub: Fedora Linux 44, R-devel (gcc16)
+* R-hub: Fedora Linux 44, R-devel (atlas)
 
 ## R CMD check results
 
-There were no ERRORs or WARNINGs, and 1 NOTE as below when run on windows (win-builder).
-Please note each of the points within the note is checked and all information is correct.
+Both R-hub checks completed with OK status, with no ERRORs, WARNINGs or NOTEs.
 
+## Changes in this release
 
-* checking CRAN incoming feasibility ... NOTE
-Maintainer: 'Takahiro Shimada <taka.shimada@gmail.com>'
-
-Possibly misspelled words in DESCRIPTION:
-  KMZ (13:43)
+* Fixed a compatibility issue with distance calculations in dupfilter_time() that caused errors on Fedora CRAN check environments.

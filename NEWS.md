@@ -9,7 +9,7 @@ News for Package 'SDLfilter'
 =========
 
 #### Version 2.4.1 (2026-12-21)
-* Fixed a compatibility issue with distance calculations in dupfilter_time().This resolves an error reported in Fedora CRAN checks.
+* Fixed a compatibility issue with distance calculations in dupfilter_time() that caused errors on Fedora CRAN check environments.
 
 
 #### Version 2.4.0 (2026-12-01)
