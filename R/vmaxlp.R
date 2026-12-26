@@ -45,6 +45,10 @@
 
 vmaxlp <- function(sdata, qi=4, nloc = 5, method = 'ML', prob=0.99, ...){
   #### Organize data
+  if(!identical(class(sdata), "data.frame")){
+    sdata <- as.data.frame(sdata)
+  }
+
   ## qi format
   sdata <- within(sdata, {
     qi[qi %in% "A"] <- "-1"
@@ -92,11 +96,11 @@ vmaxlp <- function(sdata, qi=4, nloc = 5, method = 'ML', prob=0.99, ...){
     ## continuous straight movements 
     # function to identify straight movements: (1=straight, 0=curve)
     straight <- function(i){
-      if (sdata$inAng[i] > 90){
+      if (isTRUE(sdata$inAng[i] > 90)){
         1
-      } else if (sdata$inAng[i-2] > 90 && sdata$inAng[i-1] > 90 && sdata$inAng[i] < 90 && sdata$inAng[i+1] < 90 && sdata$inAng[i+2] > 90){
+      } else if (isTRUE(sdata$inAng[i-2] > 90 && sdata$inAng[i-1] > 90 && sdata$inAng[i] < 90 && sdata$inAng[i+1] < 90 && sdata$inAng[i+2] > 90)){
         1
-      } else if(sdata$inAng[i-2] > 90 && sdata$inAng[i-1] < 90 && sdata$inAng[i] < 90 && sdata$inAng[i+1] > 90 && sdata$inAng[i+2] > 90){
+      } else if(isTRUE(sdata$inAng[i-2] > 90 && sdata$inAng[i-1] < 90 && sdata$inAng[i] < 90 && sdata$inAng[i+1] > 90 && sdata$inAng[i+2] > 90)){
         1 
       } else {
         0
