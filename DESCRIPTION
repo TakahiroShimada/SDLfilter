@@ -38,6 +38,8 @@ Imports:
     zip,
     rlang,
     units
+Suggests:
+    testthat
 License: GPL-2 | file LICENSE
 URL: https://github.com/TakahiroShimada/SDLfilter
 BugReports: https://github.com/TakahiroShimada/SDLfilter/issues
